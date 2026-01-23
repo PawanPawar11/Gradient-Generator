@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import { toast, ToastContainer } from "react-toastify";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const App = () => {
   const [gradientCount, setGradientCount] = useState(12)
@@ -110,6 +111,7 @@ const App = () => {
         </div>
       </div>
       <ToastContainer />
+      <SpeedInsights />
     </div>
   );
 };
